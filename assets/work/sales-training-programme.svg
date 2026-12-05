@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#16324F"/>
+  <g stroke="#F7F1E6" stroke-opacity=".045">
+    <path d="M100 0v520M200 0v520M300 0v520M400 0v520M500 0v520M600 0v520M700 0v520"/>
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+  </g>
+  <g fill="none" stroke="#B48A4A">
+    <circle cx="188" cy="168" r="56" stroke-opacity=".2"/>
+    <circle cx="188" cy="168" r="106" stroke-opacity=".13"/>
+    <circle cx="188" cy="168" r="156" stroke-opacity=".08"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".12">
+    <path d="M130 430v-24M190 430v-34M250 430v-48M310 430v-64M370 430v-82M430 430v-100M490 430v-116M550 430v-130M610 430v-142M670 430v-152"/>
+  </g>
+  <polyline points="130,400 190,378 250,352 310,322 370,290 430,256 490,222 550,190 610,162 670,138" fill="none" stroke="#B48A4A" stroke-width="1.4" stroke-opacity=".8"/>
+  <g fill="#F7F1E6" stroke="#B48A4A" stroke-width="1.1">
+    <circle cx="130" cy="400" r="3.1"/>
+    <circle cx="190" cy="378" r="3.1"/>
+    <circle cx="250" cy="352" r="3.1"/>
+    <circle cx="310" cy="322" r="3.1"/>
+    <circle cx="370" cy="290" r="3.1"/>
+    <circle cx="430" cy="256" r="3.1"/>
+    <circle cx="490" cy="222" r="3.1"/>
+    <circle cx="550" cy="190" r="3.1"/>
+    <circle cx="610" cy="162" r="3.1"/>
+  </g>
+  <circle cx="670" cy="138" r="5" fill="#B48A4A"/>
+  <circle cx="670" cy="138" r="16" fill="none" stroke="#B48A4A" stroke-opacity=".45"/>
+  <circle cx="670" cy="138" r="28" fill="none" stroke="#B48A4A" stroke-opacity=".18"/>
+  <g stroke="#B48A4A" stroke-opacity=".4">
+    <path d="M670 104v18M670 154v18M636 138h18M686 138h18"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".16">
+    <path d="M92 88h34M92 102h20"/>
+    <path d="M716 402h28M716 416h16"/>
+  </g>
+</svg>

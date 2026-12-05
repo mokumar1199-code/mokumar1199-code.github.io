@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#0B1F33"/>
+  <g stroke="#F7F1E6" stroke-opacity=".06">
+    <path d="M80 400h640M80 340h640M80 280h640M80 220h640M80 160h640M80 100h640"/>
+    <path d="M80 100v300M160 100v300M240 100v300M320 100v300M400 100v300M480 100v300M560 100v300M640 100v300M720 100v300"/>
+  </g>
+  <path d="M80 260h640" stroke="#B48A4A" stroke-opacity=".25" stroke-dasharray="4 8"/>
+  <g>
+    <rect x="112" y="280" width="42" height="120" fill="#F7F1E6" fill-opacity=".07"/>
+    <rect x="192" y="230" width="42" height="170" fill="#F7F1E6" fill-opacity=".07"/>
+    <rect x="272" y="305" width="42" height="95" fill="#F7F1E6" fill-opacity=".07"/>
+    <rect x="352" y="190" width="42" height="210" fill="#F7F1E6" fill-opacity=".08"/>
+    <rect x="432" y="240" width="42" height="160" fill="#F7F1E6" fill-opacity=".07"/>
+    <rect x="512" y="145" width="42" height="255" fill="#B48A4A" fill-opacity=".2"/>
+    <rect x="592" y="210" width="42" height="190" fill="#F7F1E6" fill-opacity=".07"/>
+  </g>
+  <g stroke="#B48A4A" stroke-width="1.6">
+    <path d="M512 145h42"/>
+  </g>
+  <polyline points="133,330 213,285 293,310 373,242 453,265 533,180 613,220" fill="none" stroke="#B48A4A" stroke-width="1.5" stroke-opacity=".9"/>
+  <g fill="#0B1F33" stroke="#B48A4A" stroke-width="1.3">
+    <circle cx="133" cy="330" r="3.6"/>
+    <circle cx="213" cy="285" r="3.6"/>
+    <circle cx="293" cy="310" r="3.6"/>
+    <circle cx="373" cy="242" r="3.6"/>
+    <circle cx="453" cy="265" r="3.6"/>
+    <circle cx="533" cy="180" r="3.6"/>
+    <circle cx="613" cy="220" r="3.6"/>
+  </g>
+  <g>
+    <circle cx="533" cy="180" r="15" fill="none" stroke="#B48A4A" stroke-opacity=".35"/>
+    <circle cx="533" cy="180" r="3.5" fill="#B48A4A"/>
+    <path d="M533 155v-16M533 197v16" stroke="#F7F1E6" stroke-opacity=".2"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".16">
+    <path d="M88 84h44M88 76v16M132 76v16"/>
+    <path d="M700 430h28M700 444h16"/>
+  </g>
+</svg>

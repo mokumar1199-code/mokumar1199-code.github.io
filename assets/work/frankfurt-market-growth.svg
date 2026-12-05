@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#16324F"/>
+  <g stroke="#F7F1E6" stroke-opacity=".045">
+    <path d="M100 0v520M200 0v520M300 0v520M400 0v520M500 0v520M600 0v520M700 0v520"/>
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+  </g>
+  <g fill="none" stroke="#B48A4A">
+    <circle cx="110" cy="470" r="140" stroke-opacity=".18"/>
+    <circle cx="110" cy="470" r="210" stroke-opacity=".2"/>
+    <circle cx="110" cy="470" r="280" stroke-opacity=".22"/>
+    <circle cx="110" cy="470" r="350" stroke-opacity=".38"/>
+    <circle cx="110" cy="470" r="420" stroke-opacity=".9"/>
+    <circle cx="110" cy="470" r="500" stroke-opacity=".12"/>
+  </g>
+  <g stroke="#B48A4A" stroke-opacity=".35" stroke-linecap="round">
+    <path d="M110 470V150"/>
+    <path d="M110 470 390 190"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".08">
+    <path d="M260 470 110 320M370 470 110 210M480 470 110 100"/>
+  </g>
+  <polyline points="248,450 291,411 322,357 338,291 337,217 317,139 275,62" fill="none" stroke="#B48A4A" stroke-width="1.3" stroke-opacity=".8"/>
+  <g>
+    <g fill="#F7F1E6" stroke="#B48A4A" stroke-width="1.2">
+      <circle cx="248" cy="450" r="3.4"/>
+      <circle cx="291" cy="411" r="3.4"/>
+      <circle cx="322" cy="357" r="3.4"/>
+      <circle cx="338" cy="291" r="3.4"/>
+      <circle cx="337" cy="217" r="3.4"/>
+      <circle cx="317" cy="139" r="3.4"/>
+      <circle cx="275" cy="62" r="3.4"/>
+    </g>
+    <circle cx="337" cy="217" r="13" fill="none" stroke="#B48A4A" stroke-opacity=".55"/>
+    <circle cx="110" cy="470" r="4" fill="#B48A4A"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".16">
+    <path d="M704 96v72M680 132h48"/>
+    <path d="M86 410h-34M69 427h-34"/>
+  </g>
+</svg>

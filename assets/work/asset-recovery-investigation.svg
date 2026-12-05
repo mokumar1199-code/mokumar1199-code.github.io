@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#0B1F33"/>
+  <g stroke="#F7F1E6" stroke-opacity=".05">
+    <path d="M100 0v520M200 0v520M300 0v520M400 0v520M500 0v520M600 0v520M700 0v520"/>
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+  </g>
+  <g fill="none" stroke="#B48A4A">
+    <circle cx="500" cy="255" r="44" stroke-opacity=".35"/>
+    <circle cx="500" cy="255" r="94" stroke-opacity=".28"/>
+    <circle cx="500" cy="255" r="144" stroke-opacity=".2"/>
+    <circle cx="500" cy="255" r="194" stroke-opacity=".14"/>
+    <circle cx="500" cy="255" r="244" stroke-opacity=".08"/>
+  </g>
+  <g stroke="#F7F1E6" stroke-opacity=".12">
+    <path d="M500 11v488M256 255h488"/>
+    <path d="M500 255 295 50M500 255 705 50M500 255 295 460M500 255 705 460"/>
+  </g>
+  <path d="M500 255 610 150A156 156 0 0 1 656 255Z" fill="#B48A4A" fill-opacity=".12"/>
+  <path d="M500 255 610 150" stroke="#B48A4A" stroke-opacity=".65"/>
+  <path d="M500 255a156 156 0 0 1 156 0" fill="none" stroke="#B48A4A" stroke-opacity=".35"/>
+  <g fill="#F7F1E6">
+    <circle cx="408" cy="191" r="3" fill-opacity=".55"/>
+    <circle cx="579" cy="314" r="3" fill-opacity=".55"/>
+    <circle cx="441" cy="340" r="3" fill-opacity=".45"/>
+    <circle cx="342" cy="281" r="3" fill-opacity=".4"/>
+    <circle cx="624" cy="232" r="3" fill-opacity=".45"/>
+    <circle cx="548" cy="121" r="3" fill-opacity=".4"/>
+  </g>
+  <circle cx="610" cy="150" r="6" fill="#B48A4A"/>
+  <circle cx="610" cy="150" r="16" fill="none" stroke="#B48A4A" stroke-opacity=".65"/>
+  <circle cx="610" cy="150" r="38" fill="none" stroke="#B48A4A" stroke-opacity=".22" stroke-dasharray="2 7"/>
+  <g stroke="#B48A4A" stroke-opacity=".55">
+    <path d="M610 122v14M610 164v14M582 150h14M624 150h14"/>
+  </g>
+  <path d="M586 178C545 221 522 238 500 255" fill="none" stroke="#B48A4A" stroke-opacity=".55" stroke-dasharray="2 6"/>
+  <circle cx="500" cy="255" r="4" fill="#B48A4A"/>
+  <g stroke="#F7F1E6" stroke-opacity=".16">
+    <path d="M86 92h34M86 106h20"/>
+    <path d="M716 402h28M716 416h16"/>
+  </g>
+</svg>
